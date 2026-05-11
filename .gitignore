@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# production
+dist/
+build/
+
+# environment variables
+.env
+server/.env
+client/.env
+*.env
+
+# logs
+*.log
+
+# editor files
+.vscode/
+.idea/
+.DS_Store
